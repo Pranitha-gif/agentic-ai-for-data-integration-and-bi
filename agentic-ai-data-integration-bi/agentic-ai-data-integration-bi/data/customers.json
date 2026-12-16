@@ -1,0 +1,7 @@
+[
+ {"customer_id":"C01","name":"Asha","region":"South"},
+ {"customer_id":"C02","name":"Ravi","region":"North"},
+ {"customer_id":"C03","name":"Meena","region":"West"},
+ {"customer_id":"C04","name":"John","region":"East"},
+ {"customer_id":"C05","name":"Sara","region":"South"}
+]
